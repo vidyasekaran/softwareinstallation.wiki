@@ -15,6 +15,9 @@ guru@davebeast:~/hadoop_training/kafka_2.11-1.0.0/bin$ ./kafka-server-start.sh .
 Refered to send /receive message thru consumer/producer
 https://devops.profitbricks.com/tutorials/install-and-configure-apache-kafka-on-ubuntu-1604-1/
 
+Check Nifi logs
+/home/guru/nifi-1.4.0/logs/nifi-app.log
+
 Install Apache NIFI
 wget http://www-us.apache.org/dist/nifi/1.4.0/nifi-1.4.0-bin.tar.gz
 
