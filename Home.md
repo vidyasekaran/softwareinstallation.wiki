@@ -40,3 +40,16 @@ bin/nifi.sh install dataflow
 Bring Nifi UI in local
 http://davebeast.beast.local:5555/nifi/
 
+Downloaded Hue from 
+https://github.com/cloudera/hue/downloads/
+present in local /home/guru/hue-2.1.0
+
+Hue tarball installation
+http://archive.cloudera.com/cdh/3/hue/manual.html#_restart_your_hadoop_cluster
+
+tutorial
+http://www.bogotobogo.com/Hadoop/BigData_hadoop_Hue_Install_On_Ubuntu_16_04.php
+
+http://gethue.com/how-to-build-hue-on-ubuntu-14-04-trusty/
+
+http://gethue.com/category/tutorial/
