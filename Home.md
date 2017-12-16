@@ -52,4 +52,8 @@ http://www.bogotobogo.com/Hadoop/BigData_hadoop_Hue_Install_On_Ubuntu_16_04.php
 
 http://gethue.com/how-to-build-hue-on-ubuntu-14-04-trusty/
 
+Tutorial
 http://gethue.com/category/tutorial/
+
+How to configure Hue for your Hadoop cluster
+http://gethue.com/how-to-configure-hue-in-your-hadoop-cluster/
