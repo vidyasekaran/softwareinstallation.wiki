@@ -24,6 +24,9 @@ wget http://www-us.apache.org/dist/nifi/1.4.0/nifi-1.4.0-bin.tar.gz
 Site referred to configure Apache NIFI
 http://www.geoinsyssoft.com/apache-nifi-installation-ubuntu/
 
+Nifi Reference guide
+https://nifi.apache.org/docs.html
+
 To run NiFi in the foreground, run 
 bin/nifi.sh run
 
