@@ -57,3 +57,10 @@ http://gethue.com/category/tutorial/
 
 How to configure Hue for your Hadoop cluster
 http://gethue.com/how-to-configure-hue-in-your-hadoop-cluster/
+
+
+Nifi - Kafka integration
+
+sample http file 
+http://files.grouplens.org/datasets/movielens/ml-100k-README.txt
+https://blogs.apache.org/nifi/entry/integrating_apache_nifi_with_apache
