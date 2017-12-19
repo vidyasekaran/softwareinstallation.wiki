@@ -87,3 +87,6 @@ http://davebeast.beast.local:8080/#/
 Log present in guru@davebeast:~/zeppelin-0.7.3-bin-all/logs$ tail -f zeppelin-guru-davebeast.beast.local.log
 
 
+Starting Spark
+root@davebeast:/home/guru/spark-2.2.0-bin-hadoop2.7# ./sbin/start-master.sh
+spark://davebeast.beast.local:7077
