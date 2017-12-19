@@ -90,3 +90,11 @@ Log present in guru@davebeast:~/zeppelin-0.7.3-bin-all/logs$ tail -f zeppelin-gu
 Starting Spark
 root@davebeast:/home/guru/spark-2.2.0-bin-hadoop2.7# ./sbin/start-master.sh
 spark://davebeast.beast.local:7077
+
+configuring Zeppelin for spark
+https://zeppelin.apache.org/docs/0.6.0/interpreter/spark.html
+
+Follow below to learn Zeppelin for Spark
+https://zeppelin.apache.org/docs/0.6.0/quickstart/tutorial.html
+
+
