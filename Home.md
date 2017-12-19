@@ -67,3 +67,23 @@ Nifi - Kafka integration
 sample http file 
 http://files.grouplens.org/datasets/movielens/ml-100k-README.txt
 https://blogs.apache.org/nifi/entry/integrating_apache_nifi_with_apache
+
+Zepplin install
+
+wget http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.3/zeppelin-0.7.3-bin-all.tgz
+
+quick start
+https://zeppelin.apache.org/docs/0.6.0/install/install.html#downloading-binary-package
+
+https://zeppelin.apache.org/docs/0.6.0/install/install.html#starting-apache-zeppelin-with-command-line
+
+Start Zeppelin
+
+bin/zeppelin-daemon.sh start
+
+Login Zeppelin
+http://davebeast.beast.local:8080/#/
+
+Log present in guru@davebeast:~/zeppelin-0.7.3-bin-all/logs$ tail -f zeppelin-guru-davebeast.beast.local.log
+
+
