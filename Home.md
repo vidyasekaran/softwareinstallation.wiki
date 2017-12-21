@@ -7,6 +7,9 @@ sudo service cassandra start
 sudo service cassandra stop
 sudo service cassandra status
 
+Need to use below site to install cassandra
+https://howtoprogram.xyz/2017/02/04/install-cassandra-ubuntu-16-04-lts-xenial-xerus/
+
 Start eclipse 
 /home/guru/eclipse/java-oxygen/eclipse> ./eclipse
 
