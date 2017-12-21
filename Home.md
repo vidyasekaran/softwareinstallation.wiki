@@ -1,5 +1,12 @@
 Welcome to the softwareinstallation wiki!
 
+Install Cassandra
+http://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-cassandra-on-ubuntu-16-04-and-run-a-single-node-cassandra-cluster-on-ubuntu.html
+
+sudo service cassandra start
+sudo service cassandra stop
+sudo service cassandra status
+
 Start eclipse 
 /home/guru/eclipse/java-oxygen/eclipse> ./eclipse
 
