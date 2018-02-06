@@ -1,5 +1,15 @@
 Welcome to the softwareinstallation wiki!
 
+
+Install Eclipse neon in ubuntu 
+https://linuxhint.com/install-eclipse-neon-ubuntu/
+
+install local - 
+eclipse tar - /home/vidguru/softwares
+/usr/sbin/eclipse
+
+============================================================
+
 Install Cassandra
 http://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-cassandra-on-ubuntu-16-04-and-run-a-single-node-cassandra-cluster-on-ubuntu.html
 
