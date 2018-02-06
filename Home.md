@@ -32,6 +32,11 @@ Used below url to install new softwares
  http://download.scala-ide.org/sdk/lithium/e47/scala212/stable/site 
 
 ========================================================
+Commit file from local to git
+-----------------------------
+https://www.youtube.com/watch?v=riRuOSswRxA
+
+-----------------------------------------------------
 
 Install Cassandra
 http://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-cassandra-on-ubuntu-16-04-and-run-a-single-node-cassandra-cluster-on-ubuntu.html
