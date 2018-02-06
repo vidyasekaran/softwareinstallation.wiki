@@ -1,6 +1,5 @@
 Welcome to the softwareinstallation wiki!
 
-
 Install Eclipse neon in ubuntu 
 https://linuxhint.com/install-eclipse-neon-ubuntu/
 
@@ -22,6 +21,15 @@ Integrate git with eclipse neon
 --------------------------------
 
 https://www.youtube.com/watch?v=ptK9-CNms98
+
+========================================================
+Install scala IDE plugin neon
+
+https://www.youtube.com/watch?v=THO0WLlmvVg
+http://scala-ide.org/download/current.html
+
+Used below url to install new softwares
+ http://download.scala-ide.org/sdk/lithium/e47/scala212/stable/site 
 
 ========================================================
 
