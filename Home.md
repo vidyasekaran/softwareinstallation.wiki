@@ -8,6 +8,14 @@ install local -
 eclipse tar - /home/vidguru/softwares
 /usr/sbin/eclipse
 
+workspace - /usr/local/src/workspace
+
+Starting eclipse
+
+vidguru@guru:/usr/sbin/eclipse$ sudo su
+[sudo] password for vidguru: 
+root@guru:/usr/sbin/eclipse# ./eclipse 
+
 ============================================================
 
 Integrate git with eclipse neon
