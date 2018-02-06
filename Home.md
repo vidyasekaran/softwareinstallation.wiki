@@ -10,6 +10,13 @@ eclipse tar - /home/vidguru/softwares
 
 ============================================================
 
+Integrate git with eclipse neon
+--------------------------------
+
+https://www.youtube.com/watch?v=ptK9-CNms98
+
+========================================================
+
 Install Cassandra
 http://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-cassandra-on-ubuntu-16-04-and-run-a-single-node-cassandra-cluster-on-ubuntu.html
 
