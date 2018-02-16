@@ -1,7 +1,21 @@
 Welcome to the softwareinstallation wiki!
 
+Installed maven from ...
+https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04
+
+
+Installed STS from 
+http://harishshan.blogspot.in/2014/05/install-spring-tool-suite-on-ubuntu.html
+https://spring.io/tools/sts/all
+
 Install Eclipse neon in ubuntu 
 https://linuxhint.com/install-eclipse-neon-ubuntu/
+
+PySpark installation and documention
+http://www.bogotobogo.com/Hadoop/BigData_hadoop_Apache_Spark_PySpark.php
+
+Jyputer installation
+http://www.bogotobogo.com/python/IPython/IPython_Jupyter_Install_iPython_Notebook_Matplotlib_Publishing_it_to_Github.php#Jupyter-Install-pip
 
 install local - 
 eclipse tar - /home/vidguru/softwares
