@@ -1,5 +1,10 @@
 Welcome to the softwareinstallation wiki!
 
+Install mysql
+https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04
+
+
+
 Installed maven from ...
 https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04
 
