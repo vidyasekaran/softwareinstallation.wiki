@@ -6,6 +6,13 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 connect to mysql
 sudo mysql --password
 
+
+Bookstore schemas
+
+https://github.com/tamaslang/book-inventory-boot
+
+https://github.com/amira-mo7amd/Book-Store/blob/master/BookStore/BookStore_Schema
+
 Installed maven from ...
 https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04
 
