@@ -1,5 +1,8 @@
 Welcome to the softwareinstallation wiki!
 
+Install mesos
+https://archive.apache.org/dist/mesos/
+
 Install mysql
 https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04
 
