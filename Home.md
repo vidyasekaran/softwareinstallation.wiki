@@ -19,6 +19,7 @@ https://stackoverflow.com/questions/39970891/could-not-find-jenkins-home-folder-
 
 Install mesos - Deploy a Mesos Cluster with 7 Commands Using Docker
 https://medium.com/@gargar454/deploy-a-mesos-cluster-with-7-commands-using-docker-57951e020586
+https://blog.couchbase.com/docker-apache-mesos-marathon/
 
 Install mesos
 https://archive.apache.org/dist/mesos/
