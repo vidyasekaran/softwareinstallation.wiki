@@ -21,6 +21,33 @@ Install mesos - Deploy a Mesos Cluster with 7 Commands Using Docker
 https://medium.com/@gargar454/deploy-a-mesos-cluster-with-7-commands-using-docker-57951e020586
 https://blog.couchbase.com/docker-apache-mesos-marathon/
 
+ An Introduction to Mesosphere
+https://www.digitalocean.com/community/tutorials/an-introduction-to-mesosphere
+
+HOST_IP=192.168.0.106
+
+Step 2: Start the ZooKeeper container.
+docker run -d \
+-p 2181:2181 \
+-p 2888:2888 \
+-p 3888:3888 \
+garland/zookeeper
+
+Step 3: Start Mesos Master
+docker run --net="host" \
+-p 5050:5050 \
+-e "MESOS_HOSTNAME=${HOST_IP}" \
+-e "MESOS_IP=${HOST_IP}" \
+-e "MESOS_ZK=zk://${HOST_IP}:2181/mesos" \
+-e "MESOS_PORT=5050" \
+-e "MESOS_LOG_DIR=/var/log/mesos" \
+-e "MESOS_QUORUM=1" \
+-e "MESOS_REGISTRY=in_memory" \
+-e "MESOS_WORK_DIR=/var/lib/mesos" \
+-d \
+garland/mesosphere-docker-mesos-master
+
+
 Install mesos
 https://archive.apache.org/dist/mesos/
 
