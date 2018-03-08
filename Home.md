@@ -3,6 +3,9 @@ Welcome to the softwareinstallation wiki!
 Install Docker
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04
 
+How to run Jenkins with docker?
+https://emilwypych.com/2017/10/29/how-to-run-jenkins-with-docker/
+
 Install mesos
 https://archive.apache.org/dist/mesos/
 
