@@ -17,6 +17,9 @@ https://emilwypych.com/2017/10/29/how-to-run-jenkins-with-docker/
 Could not find jenkins_home folder in Ubuntu after downloading the Docker Jenkins Image
 https://stackoverflow.com/questions/39970891/could-not-find-jenkins-home-folder-in-ubuntu-after-downloading-the-docker-jenkin
 
+Install mesos - Deploy a Mesos Cluster with 7 Commands Using Docker
+https://medium.com/@gargar454/deploy-a-mesos-cluster-with-7-commands-using-docker-57951e020586
+
 Install mesos
 https://archive.apache.org/dist/mesos/
 
