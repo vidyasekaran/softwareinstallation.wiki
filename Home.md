@@ -1,5 +1,13 @@
 Welcome to the softwareinstallation wiki!
 
+my docker admin user - 
+
+Username:guru
+Password:guru
+Confirm password:guru
+Full name:yogananda
+E-mail address:vidguru1008@gmail.com
+
 Install Docker
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04
 
