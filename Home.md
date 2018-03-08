@@ -24,7 +24,6 @@ https://blog.couchbase.com/docker-apache-mesos-marathon/
  An Introduction to Mesosphere
 https://www.digitalocean.com/community/tutorials/an-introduction-to-mesosphere
 
-HOST_IP=192.168.0.106
 
 Step 2: Start the ZooKeeper container.
 docker run -d \
