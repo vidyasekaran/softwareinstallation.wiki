@@ -6,6 +6,9 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 How to run Jenkins with docker?
 https://emilwypych.com/2017/10/29/how-to-run-jenkins-with-docker/
 
+Could not find jenkins_home folder in Ubuntu after downloading the Docker Jenkins Image
+https://stackoverflow.com/questions/39970891/could-not-find-jenkins-home-folder-in-ubuntu-after-downloading-the-docker-jenkin
+
 Install mesos
 https://archive.apache.org/dist/mesos/
 
