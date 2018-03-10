@@ -1,5 +1,8 @@
 Welcome to the softwareinstallation wiki!
 
+How to Install Oracle VirtualBox 5.2 on Ubuntu 17.10/16.04, Debian 9/8 
+https://tecadmin.net/install-oracle-virtualbox-on-ubuntu/
+
 Install docker compose
 https://github.com/docker/compose/releases/
 
