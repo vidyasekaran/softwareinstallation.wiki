@@ -1,5 +1,16 @@
 Welcome to the softwareinstallation wiki!
 
+Dockerize a Spring Boot application
+https://thepracticaldeveloper.com/2017/12/11/dockerize-spring-boot/
+
+Applying Gamification to Sonar (SonarQube) to encourage developers to pay the Technical Debt.
+https://thepracticaldeveloper.com/code-quality-game/
+
+HOW TO BE A GOOD SOFTWARE ARCHITECT IN AN AGILE ENVIRONMENT
+https://thepracticaldeveloper.com/2015/11/29/architecture-and-agile-a-plan/
+
+https://thepracticaldeveloper.com/2016/02/06/test-coverage-analysis-for-your-spring-boot-app/
+
 How to Install Oracle VirtualBox 5.2 on Ubuntu 17.10/16.04, Debian 9/8 
 https://tecadmin.net/install-oracle-virtualbox-on-ubuntu/
 
