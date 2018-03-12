@@ -1,5 +1,8 @@
 Welcome to the softwareinstallation wiki!
 
+Install nodejs
+https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
+
 Dockerize a Spring Boot application
 https://thepracticaldeveloper.com/2017/12/11/dockerize-spring-boot/
 
