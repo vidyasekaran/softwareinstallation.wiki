@@ -84,6 +84,11 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 connect to mysql
 sudo mysql --password
 
+Install mysql workbench
+
+sudo apt-get install mysql-workbench
+
+From Search computer in ubuntu - search mysql and execute mysqlworkbench
 
 Bookstore schemas
 
