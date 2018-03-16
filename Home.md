@@ -1,5 +1,8 @@
 Welcome to the softwareinstallation wiki!
 
+Install VisualStudio
+https://code.visualstudio.com/docs/?dv=linux64_deb
+
 git cloned
 https://github.com/guylabs/angular-spring-data-rest-sample
 
