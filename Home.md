@@ -1,5 +1,11 @@
 Welcome to the softwareinstallation wiki!
 
+git cloned
+https://github.com/guylabs/angular-spring-data-rest-sample
+
+Install bower
+https://tecadmin.net/install-bower-on-ubuntu/#
+
 Install nodejs
 https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 
