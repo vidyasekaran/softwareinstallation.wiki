@@ -3,6 +3,9 @@ Welcome to the softwareinstallation wiki!
 Install VisualStudio
 https://code.visualstudio.com/docs/?dv=linux64_deb
 
+do complete angularjs project
+https://code.visualstudio.com/docs/nodejs/angular-tutorial
+
 git cloned
 https://github.com/guylabs/angular-spring-data-rest-sample
 
