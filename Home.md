@@ -9,12 +9,13 @@ npm install bootstrap
 
 Bootstrap getting Started..
 https://getbootstrap.com/docs/3.3/getting-started/
-
-
+==================
 Cover image for Getting Started with Bootstrap 4 for Web Development
 Getting Started with Bootstrap 4 for Web Development
 by Silvio Moreto
 
+Start from Chapter 2 : Creating a Solid Scaffolding
+===================================================
 
 I tried the below to learn bootstrap
 https://www.youtube.com/watch?v=GU6EWzBGo64
