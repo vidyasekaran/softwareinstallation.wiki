@@ -37,6 +37,11 @@ https://tecadmin.net/install-bower-on-ubuntu/#
 Install nodejs
 https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 
+Learning node
+https://docs.npmjs.com/getting-started/installing-npm-packages-locally
+https://www.tutorialspoint.com/nodejs/nodejs_callbacks_concept.htm
+https://davidwalsh.name/tutorials/nodejs
+
 Dockerize a Spring Boot application
 https://thepracticaldeveloper.com/2017/12/11/dockerize-spring-boot/
 
