@@ -44,7 +44,8 @@ https://davidwalsh.name/tutorials/nodejs
 node mysql
 https://www.codediesel.com/nodejs/querying-mysql-with-node-js/
 https://www.youtube.com/watch?v=PyJz-E4FKJI
-
+http://blog.chapagain.com.np/node-js-express-mysql-simple-add-edit-delete-view-crud/
+https://appdividend.com/2018/01/21/angular-5-crud-tutorial-example-scratch/
 
 Dockerize a Spring Boot application
 https://thepracticaldeveloper.com/2017/12/11/dockerize-spring-boot/
