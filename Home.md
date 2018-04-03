@@ -43,6 +43,8 @@ https://www.tutorialspoint.com/nodejs/nodejs_callbacks_concept.htm
 https://davidwalsh.name/tutorials/nodejs
 node mysql
 https://www.codediesel.com/nodejs/querying-mysql-with-node-js/
+https://www.youtube.com/watch?v=PyJz-E4FKJI
+
 
 Dockerize a Spring Boot application
 https://thepracticaldeveloper.com/2017/12/11/dockerize-spring-boot/
